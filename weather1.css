@@ -1,0 +1,43 @@
+h1{
+    color: white;
+}
+body{
+    background-color:rgb(56, 189, 233);
+}
+input{
+    height: 30px;
+    width: 700px;
+    border-radius: 50px;
+
+}
+img{
+    height: 500px;
+    width: 500px;
+    top: 500px;
+    left: 500px;
+}
+button{
+    height: 30px;
+    border-radius: 50px;
+}
+.forecast{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    color: white;
+}
+
+.day{
+    text-align: center;
+    color: white;
+}
+.currentWeather{
+    color: white;
+}
+.details{
+    color: white;
+}
+.detail-box{
+    color: white;
+}
+

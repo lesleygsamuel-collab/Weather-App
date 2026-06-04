@@ -1,0 +1,30 @@
+h1{ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     font-style: normal; 
+     color: white; 
+     align-items: center; 
+     display: block; 
+     margin: auto; 
+     width: 50%; 
+     position: relative; 
+     left: 185px; 
+    } body{
+        background-color: rgb(56, 189, 233);
+    } button{
+        background-color:black; 
+        color: white;
+        height: 50px;
+        width: 50px; 
+        font-size:xx-large; 
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        align-items: center; 
+        display: block;
+        margin: auto; 
+        width: 50%; 
+        border-radius: 50px;
+    } img{
+        display: block;
+        margin: auto;
+        width: 50%;
+        height: 300px;
+        width: 300px; 
+    }

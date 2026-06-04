@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link rel="stylesheet" href="weather1.css"></link>
+</head>
+<body>
+    <input type="text" id="searchCity" placeholder="Enter a city">
+    <button onclick="searchWeather()">Search</button>
+    <div id="results">
+      <p>Loading default forecast</p>
+    </div>
+    <br><br>
+
+    <div class="currentWeather">
+        <h1 id="cityName">Johannesburg</h1>
+        <p class="temp"id="temperature">22&deg;C</p>
+        <p class="condition" id="condition">Sunny</p>
+    </div>
+
+     <div class="details">
+      <div class="detail-box">
+        <p>Humidity</p>
+        <p id="humidity">60%</p>
+      </div>
+
+      <div class="detail-box">
+        <p>Wind</p>
+        <p id="wind">15 km/h</p>
+      </div>
+
+      <div class="detail-box">
+        <p>Feels Like</p>
+        <p id="feelsLike">24&deg;C</p>
+      </div>
+    </div>
+
+    <div class="forecast">
+      <div class="day">
+        <p>Mon</p>
+        <p>☀️</p>
+        <p>25&deg;C</p>
+      </div>
+
+      <div class="day">
+        <p>Tue</p>
+        <p>🌧️</p>
+        <p>20&deg;C</p>
+      </div>
+
+      <div class="day">
+        <p>Wed</p>
+        <p>☁️</p>
+        <p>22&deg;C</p>
+      </div>
+    </div>
+
+  </div>
+   <img src="C:\Users\teamj\Downloads\maxresdefault.jpg">
+<script src="weather1.js"></script>
+</body>
+</html>
